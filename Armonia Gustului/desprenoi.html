@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="desprenoi.css">
+    <title>Despre noi</title>
+</head>
+<body>
+    <header id = "header">
+        <a href = "index.html" class = "logo">
+            <img src ="imagini/LOGO.jpeg" alt="logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="desprenoi.html">Despre noi</a></li>
+
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Rețete
+                        <img src="imagini/icons/icons8-arrow-down-30.png" alt="Săgeată în jos" class="arrow">
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#retete1">Aperitive</a>
+                        <a href="#retete2">Salate</a>
+                        <a href="#retete3">Ciorbe și Supe</a>
+                        <a href="#retete3">Feluri principale și Granituri</a>
+                        <a href="deserturi.html">Deserturi</a>
+                        <!-- Poți adăuga mai multe linkuri aici -->
+                    </div>
+
+
+                    <li class="dropdown">
+                        <a href="javascript:void(0)" class="dropbtn">Rețete speciale
+                            <img src="imagini/icons/icons8-arrow-down-30.png" alt="Săgeată în jos" class="arrow">
+                        </a>
+                        <div class="dropdown-content">
+                            <a href="vegan.html">Vegane</a>
+                            <a href="#speciala2">Vegetariene</a>
+                            <a href="#speciala3">Fără gluten </a>
+                        </div>
+                    </li>    
+                
+                
+                <li><a href="TehniciCulinare.html">Tehnici culinare</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                
+                <li class="search-container">
+                    <a href="javascript:void(0)" class="search-icon" onclick="toggleSearch()">
+                        <img src="imagini/icons/Search.png" alt="Caută rețetă sau ingrident..." class="custom-icon">
+                    </a>
+                    <input type="text" id="search-input" placeholder="Caută rețetă sau ingrident..." />
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class = "despre-noi-container">
+        <h1> Despre noi </h1>
+
+        <div class = "content1">
+            <p class="indented">Bun venit pe Armonia Gustului, locul unde pasiunea pentru gătit prinde viață și fiecare rețetă este o poveste!
+               Suntem o comunitate dedicată celor care iubesc să exploreze bucătăria, de la rețete tradiționale și autentice până la creații moderne și inovatoare.</p>
+        </div>
+
+
+        <div class = "content2">      
+            <p>Misiunea noastră este să aducem inspirație și bucurie în casele voastre prin rețete atent selectate și testate. Credem că gătitul nu este doar despre hrană,
+               ci despre momente de împărtășire cu familia și prietenii, despre redescoperirea aromelor copilăriei și despre bucuria de a experimenta.</p>  
+            <img src="imagini/despre noi femeia.jpg" alt = "Despre noi - Bucatar">      
+        </div>  
+
+        <div class = "content3">
+            <img src="imagini/despre noi man.jpg" alt = "Despre noi - Bucatar">
+            <p class="indented"> Indiferent dacă ești un bucătar începător sau un pasionat cu experiență, vei găsi aici o varietate de rețete care să te inspire. De la preparate rapide pentru zilele aglomerate,
+                 până la mese sofisticate pentru ocazii speciale, Armonia Gustului îți oferă tot ce ai nevoie pentru a face fiecare masă memorabilă. </p>
+
+        </div>
+        <div class = "content4">
+            <p> Fiecare rețetă este însoțită de sfaturi practice și sugestii de prezentare, astfel încât să obții de fiecare dată un rezultat de succes. De asemenea, ne preocupăm să oferim opțiuni
+             pentru toate preferințele și dietele: vegan, vegetarian, fără gluten și multe altele.
+         </p>
+            <p class="indented">Te invităm să faci parte din comunitatea noastră, să împărtășești idei, să comentezi rețetele și să ne spui cum ți-au ieșit preparatele. Gătitul devine mult mai plăcut atunci când este împărtășit!
+         </p>
+         <p class = "text">Cu drag, <strong>Armonia Gustului!</strong></p>
+         </div>
+    </section>
+   
+
+    <footer class = "footer">
+        <div class = "footer-content">
+        <div class = "footer-links">
+            <a href = "index.html">Acasă</a>
+            <a href = "desprenoi.html">Despre noi</a>
+            <a href = "contact.html">Contact</a>
+            <a href = "#">Politici și Termeni</a>
+        </div>
+        <div class="footer-social">
+            <span>Urmărește-ne</span>
+            <a href="#"><img src="imagini/icons/icons8-instagram-48.png" alt="Instagram"></a>
+            <a href="#"><img src="imagini/icons/icons8-facebook-48.png" alt="Facebook"></a>
+            <a href="#"><img src="imagini/icons/icons8-pinterest-48.png" alt="Pinterest"></a>
+          </div>
+    </div>
+     </footer>
+
+  <script src="desprenoi.js"></script>
+</body>
+</html>

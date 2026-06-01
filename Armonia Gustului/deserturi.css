@@ -1,0 +1,514 @@
+body{
+    background-color: #FBF6F6;
+    margin: 0; 
+    padding: 0;
+    padding-top: 60px; 
+   
+}
+
+
+header{
+    display: flex;
+    background-color: white;
+    width: 100%;      
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 1000; 
+    transition: top 0.3s ease; 
+    justify-content: space-between; 
+}
+
+
+
+/*pt submeniu*/
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none; 
+    position: absolute;
+    background-color: #fff;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd; 
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content {
+    transition: opacity 0.4s ease-in-out;
+}
+
+
+
+.logo img{
+    height: 20px;
+    padding-left: 35px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    padding-right: 45px;  
+    align-items: center; 
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    align-items: center;
+}
+
+.arrow {
+    width: 18px;
+    height: 18px;
+    margin-left: 8px;
+    transition: transform 0.3s ease; 
+    vertical-align: middle;  
+}
+
+.dropdown:hover .arrow {
+    transform: rotate(180deg);
+}
+
+
+
+      /*BARA DE SEARCH*/
+.custom-icon {
+    width: 35px; 
+    height: 29px;
+    cursor: pointer; 
+    transition: transform 0.3s ease; 
+    vertical-align: middle; 
+}
+
+.custom-icon:hover {
+    transform: scale(1.1); 
+}
+
+
+.search-container input {
+    display: none; 
+    position: absolute;
+    right: 0;
+    top: 50px;
+    margin-right: 10px;
+    border: 1px solid #b47105;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 8px;
+    width: 250px;
+    z-index: 2000;
+    padding: 10px;
+    background: rgba(250, 223, 180, 0.953);
+}
+
+.search-container.active input {
+    display: block;
+}
+
+
+.recipes{
+    text-align: justify;
+    margin: 0 auto; 
+    padding: 0 20px;
+}
+
+.recipes-container {
+    display: grid;
+    width: 100%;
+    margin: 0 auto;
+    justify-items: center;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; 
+    justify-items: center; 
+}
+
+
+   .recipes img{
+    
+    text-align: center; 
+   
+   } 
+
+ 
+
+   .recipes a{
+    text-decoration: none;  
+    display: block; 
+    color: black; 
+    font-weight: bold;
+    word-wrap: break-word;
+    max-width: 250px; 
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+   .recipes-item img{
+    width: 280px;
+    height: 180px;
+    border-radius: 25px;
+    justify-content: center; 
+    flex-wrap: wrap;
+    display: inline-block;
+   }
+
+ .recipes-item{
+    text-align: center;
+    width: 100%; 
+    max-width: 280px; 
+    margin: 0; 
+    
+ }
+
+.recipes-item p{
+    max-width: 200px;  
+}
+
+
+
+.recipes h2{
+    margin-bottom: 35px; 
+    font-size: 18px;
+}
+
+
+.recipe h3{
+    font-size: 16px;
+    margin: 10px 0 0;
+}
+
+.recipe { 
+    background-color: #fbf6f6f3;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(223, 10, 10, 0.1);
+    padding: 10px;
+    width:110%;
+    max-width:280px; 
+    height: 420px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.recipe p {
+  margin: 5px 0;
+  font-weight: 100;
+  font-size: 14px;
+  max-width: 200px; 
+  margin-left: auto;
+  margin-right: auto;
+} 
+
+#paragraf-r  {
+    margin-left:10px;
+    text-align: left;
+    max-width: fit-content;
+    line-height: 1.2;
+}
+
+.review-stars {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    color: #FFD700; 
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+.review-stars span {
+    margin-left: 15px;
+    font-size: 15px;
+    color: #6B6161; 
+}
+
+
+
+.pagination {
+    display: flex;
+    margin-left: 48%;
+    align-items: center;
+    gap: 10px; 
+    margin-top: 5%;
+    margin-bottom: 5%; 
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.page-btn {
+    width: 48px;
+    height: 48px;
+    color: white;
+    background-color: rgba(242, 132, 33, 0.28);  
+    border-radius: 50%;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 25px/55;
+    transition: all 0.3s ease;
+}
+
+.page-btn-2{
+    background-color: rgba(232, 171, 116, 0.35);  
+    color: white;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+.page-btn:hover {
+    background-color: #df9964;
+    color: white;
+}
+
+.next-btn {
+    font-size: 17px;
+    color: rgb(0, 0, 0);   
+    text-decoration: none;
+    margin: 10px 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.next-btn:hover {
+    color: rgba(102, 95, 95, 0.816);
+}
+
+.page-btn-2:hover {
+    background-color: #df9964;
+    color: white;
+}
+
+.footer {
+    background: linear-gradient(
+        to right,
+        rgba(238, 46, 31, 100), 
+        rgba(240, 80, 54, 100), 
+        rgba(243, 117, 58, 100),
+        rgba(230, 125, 13, 0.76) 
+    ); 
+    color: white;
+    padding: 25px 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+  }
+  
+
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-social {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .footer-social span {
+    font-size: 16px;
+    flex-direction: column;
+  }
+  
+  .footer-social a img {
+    width: 32px;
+    height: 32px;
+  }
+  
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 5px; 
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+    margin: 20px 20PX; 
+}
+
+.breadcrumb a {
+    text-decoration: none; 
+    color: black;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline; 
+}
+
+.breadcrumb span {
+    color: #000; 
+}
+
+.breadcrumb .active {
+    color: #E76F51;
+    font-weight: bold;
+    pointer-events: none; 
+}
+
+
+
+.hamburger-menu {
+    display: none;
+     font-size: 30px;
+     cursor: pointer;
+     color: rgb(105, 54, 54);
+     justify-content: center;
+     align-items: center;
+     position: absolute;
+     right: 20px;
+     top: 15px;
+     z-index: 1001;
+ }
+ 
+ .hamburger-menu.active {
+     font-size: 30px;
+     color: rgb(255, 255, 255);
+ }
+ 
+@media screen and (max-width: 768px) {
+    .desktop-menu {
+        display: none;
+    }
+
+   
+   
+    .hamburger-menu  {
+        display: flex; /* Afișează pe mobile */
+        font-size: 30px;
+        align-items: center;
+        cursor: pointer;
+    }
+    
+nav{
+    display: none; /* Ascundem meniul inițial */
+    flex-direction: column;
+    background-color: white;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+.nav {
+    display: none;
+    flex-direction: column;
+}
+
+
+
+nav.active {
+    display: flex;
+}
+
+nav ul {
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+}
+
+/* Permite submeniurilor să se deschidă pe mobil */
+.dropdown-content {
+    position: static;
+    display: none;
+    box-shadow: none;
+    background: none;
+}
+
+.dropdown-content a {
+    padding: 8px 16px;
+}
+
+.dropdown.active .dropdown-content {
+    display: block;
+}
+
+
+
+
+
+
+
+    #mobile-menu-nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+    }
+
+    #mobile-menu-nav ul li {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    #mobile-menu-nav ul li a {
+        text-decoration: none;
+        color: #333;
+        font-size: 18px;
+    }
+
+    #mobile-menu-nav ul li a:hover {
+        color: #007BFF; /* Albastru la hover */
+    }
+
+    #mobile-menu-nav.hidden {
+        display: none;
+    }
+
+    #mobile-menu-nav.visible {
+        display: flex;
+    }
+}

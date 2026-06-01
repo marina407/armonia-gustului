@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contact.css">
+    <title>Contact</title>
+</head>
+<body>
+    <div class="hamburger-menu" id="hamburger-menu">
+        &#9776;
+    </div>   
+    <header id = "header">
+        <a href = "index.html" class = "logo">
+            <img src ="imagini/LOGO.jpeg" alt="logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="desprenoi.html">Despre noi</a></li>
+
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Rețete
+                        <img src="imagini/icons/icons8-arrow-down-30.png" alt="Săgeată în jos" class="arrow">
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#retete1">Aperitive</a>
+                        <a href="#retete2">Salate</a>
+                        <a href="#retete3">Ciorbe și Supe</a>
+                        <a href="#retete3">Feluri principale și Granituri</a>
+                        <a href="deserturi.html">Deserturi</a>
+                        <!-- Poți adăuga mai multe linkuri aici -->
+                    </div>
+
+                    <li class="dropdown">
+                        <a href="javascript:void(0)" class="dropbtn">Rețete speciale
+                            <img src="imagini/icons/icons8-arrow-down-30.png" alt="Săgeată în jos" class="arrow">
+                        </a>
+                        <div class="dropdown-content">
+                            <a href="vegan.html">Vegane</a>
+                            <a href="#speciala2">Vegetariene</a>
+                            <a href="#speciala3">Fără gluten </a>
+                        </div>
+                    </li>    
+                                
+                <li><a href="TehniciCulinare.html">Tehnici culinare</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                
+                <li class="search-container">
+                    <a href="javascript:void(0)" class="search-icon" onclick="toggleSearch()">
+                        <img src="imagini/icons/Search.png" alt="Caută rețetă sau ingrident..." class="custom-icon">
+                    </a>
+                    <input type="text" id="search-input" placeholder="Caută rețetă sau ingrident..." />
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+   <h1>Contact</h1>
+   <div class = "content">
+    <div class="message">
+        <p>Mulțumim că ai vizitat site-ul nostru de rețete! Sperăm să încerci una (sau toate) dintre rețetele noastre delicioase! :)</p>
+        <p>Ne-ar face mare plăcere să auzim părerile tale sau să răspundem la orice întrebări ai putea avea. Suntem aici să te ajutăm
+           să descoperi mai multă inspirație în bucătărie!</p>
+        <p>Pentru a fi mereu la curent cu cele mai noi rețete, asigură-te că ne urmărești pe rețelele noastre de socializare!</p>
+        <div class="social">
+            <a href="#"><img src="imagini/icons/icons8-instagram-48.png" alt="Instagram"></a>
+            <a href="#"><img src="imagini/icons/icons8-facebook-48.png" alt="Facebook"></a>
+            <a href="#"><img src="imagini/icons/icons8-pinterest-48.png" alt="Pinterest"></a>
+          </div>
+    </div>
+       
+   <div class="formular">
+    <h2>Formular de contact</h2>
+    <form action="mailto:armoniagustului@gmail.com" method="post" enctype="text/plain">
+        <label for="nume">Nume*</label>
+        <input type="text" id="nume" name="nume" required>
+        <label for="prenume">Prenume*</label>
+        <input type="text" id="prenume" name="prenume" required>
+        <label for="email">E-mail*</label>
+        <input form="email" id="email" name="email" required>
+        <label for="mesak">Mesaj*</label>
+        <textarea id="mesaj" name="mesaj" required></textarea>
+        <button type="submit">Trimite</button>
+    </form>
+   </div>
+</div>
+   <footer class = "footer">
+    <div class = "footer-content">
+    <div class = "footer-links">
+        <a href = "index.html">Acasă</a>
+        <a href = "desprenoi.html">Despre noi</a>
+        <a href = "contact.html">Contact</a>
+        <a href = "#">Politici și Termeni</a>
+    </div>
+    <div class="footer-social">     
+        <a href="#"><img src="imagini/icons/icons8-instagram-48.png" alt="Instagram"></a>
+        <a href="#"><img src="imagini/icons/icons8-facebook-48.png" alt="Facebook"></a>
+        <a href="#"><img src="imagini/icons/icons8-pinterest-48.png" alt="Pinterest"></a>
+      </div>
+</div>
+
+ </footer>
+
+ <script src="contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="vegan.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">   <!-- stelute review -->
+
+    <title>Rețete vegane</title>
+</head>
+<body>
+    <header id = "header">
+        <a href = "index.html" class = "logo">
+            <img src ="imagini/LOGO.jpeg" alt="logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="desprenoi.html">Despre noi</a></li>
+
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Rețete
+                        <img src="imagini/icons/icons8-arrow-down-30.png" alt="Săgeată în jos" class="arrow">
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#retete1">Aperitive</a>
+                        <a href="#retete2">Salate</a>
+                        <a href="#retete3">Ciorbe și Supe</a>
+                        <a href="#retete3">Feluri principale și Granituri</a>
+                        <a href="deserturi.html">Deserturi</a>
+                        <!-- Poți adăuga mai multe linkuri aici -->
+                    </div>
+
+
+                    <li class="dropdown">
+                        <a href="javascript:void(0)" class="dropbtn">Rețete speciale
+                            <img src="imagini/icons/icons8-arrow-down-30.png" alt="Săgeată în jos" class="arrow">
+                        </a>
+                        <div class="dropdown-content">
+                            <a href="#speciala1">Vegane</a>
+                            <a href="#speciala2">Vegetariene</a>
+                            <a href="#speciala3">Fără gluten </a>
+                        </div>
+                    </li>    
+                
+                
+                <li><a href="TehniciCulinare.html">Tehnici culinare</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                
+                <li class="search-container">
+                    <a href="javascript:void(0)" class="search-icon" onclick="toggleSearch()">
+                        <img src="imagini/icons/Search.png" alt="Caută rețetă sau ingrident..." class="custom-icon">
+                    </a>
+                    <input type="text" id="search-input" placeholder="Caută rețetă sau ingrident..." />
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+                        <!--breadcrumb-->
+    <nav class="breadcrumb">
+    <a href="retete-speciale.html">Rețete Speciale</a>
+    <span>&gt;</span>
+    <a href="vegane.html" class="active">Vegane</a>
+    </nav>                    
+
+
+
+    <section class = "recipes">
+        <h2>Explorează o selecție delicioasă de rețete vegane, perfect adaptate pentru un stil de viață sănătos și sustenabil!</h2>
+        <div class="recipes-container">
+        <div class = "recipes-item">
+            <a href="#">
+                <article class="recipe">
+                    <h3>Plăcintă vegană cu dovleac</h3>
+                    <img src="imagini/placinta vegana prezentare.png ">
+            <p>Un desert sănătos, cu crustă crocantă și umplutură cremoasă de dovleac. Perfectă pentru toamnă!</p>
+            <p id="paragraf-r">Timp total pentru pregătire și gătire: 1 oră și 5 minute</p>
+            <div class="review-stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              <span>(30)</span>
+             </div>
+            </article>
+            </a>            
+        </div>
+
+
+
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                <article class="recipe">
+                    <h3>Șnițele de soia</h3>
+                    <img src="imagini/snitel soia prezentare.jpg">
+                    <p>Alternative delicioase la șnițelele tradiționale, crocante la exterior și fragede la interior, ideale pentru o masă rapidă și hrănitoare.</p>
+                    <p id="paragraf-r">Timp total pentru pregătire și gătire: 50 min</p>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      <span>(42)</span>
+                     </div>
+
+                </article>
+            </a>            
+        </div>
+
+
+
+
+
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Pad thai vegan cu legume 
+                        si taitei cu hrisca</h3>
+                <img src="imagini/pai dhai prezentare.jpg ">
+                <p>Un preparat simplu și nutritiv, cu tăiței fără gluten, combinați cu legume sotate și un dressing ușor pe bază de susan sau soia.</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire: 25 min</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  <span>(30)</span>
+                 </div>
+
+                 </article>
+                </a>           
+        </div>
+
+
+
+
+
+
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Ciorbă de perișoare din ciuperci</h3>
+                <img src="imagini/ciorba perisoare prezentare.jpg">
+                <p>Ciorbă aromată, cu perișoare din ciuperci și orez, într-un lichid acrișor și bogat, perfect pentru zilele reci.</p>     
+                <p id="paragraf-r">Timp total pentru pregătire și gătire:  1 oră și 5 minute</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  <span>(61)</span>
+                 </div>
+
+                 </article>
+                </a>           
+        </div>
+
+
+
+
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3> Gratin de cartofi si brocoli</h3>
+                <img src="imagini/granit de cartofi prezentare.jpg">
+                <p>Un preparat cremos și reconfortant, cu straturi de cartofi și broccoli, acoperite cu un sos vegan savuros și rumenite la cuptor.</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire: 50 min</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  <span>(53)</span>
+                 </div>
+
+                 </article>
+                </a>           
+        </div>
+
+
+
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Terci de ovăz cu unt de arahide și
+                        semințe de chia</h3>
+                <img src="imagini/terci de ovaz prezentare.jpg ">
+                <p>Mic dejun sănătos și consistent, cu ovăz cremos, unt de arahide, semințe de chia și topping-uri de fructe proaspete sau nuci.</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire: 25 min</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                  <span>(37)</span>
+                 </div>
+
+                 </article>
+                </a>           
+        </div>
+
+
+
+
+
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Drob de ciuperci vegan</h3>
+                <img src="imagini/drop de ciuperci prezentare.jpg ">
+                <p>O rețetă tradițională reinterpretată, cu ciuperci, ceapă verde, usturoi și verdețuri proaspete.</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire:  1 oră și 5 minute</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  <span>(40)</span>
+                 </div>
+
+                 </article>
+                </a>           
+        </div>
+
+
+
+
+
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Dovleac copt</h3>
+                <img src="imagini/dovleac copt prezentarr.jpg ">
+                <p>Un desert simplu, sănătos și plin de savoare, dovleacul copt se evidențiază prin textura moale și gustul dulce..</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire: 50 min</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  <span>(71)</span>
+                 </div>
+
+                 </article>
+                </a>           
+        </div>
+
+
+
+
+
+
+
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Supă cremă de ardei copți</h3>
+                <img src="imagini/pai dhai prezentare.jpg ">
+                <p>O supă fină și dulceagă, cu ardei copți, roșii și mirodenii, servită cu crutoane sau semințe crocante..</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire: 25 min</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  <span>(59)</span>
+                 </div>
+
+                 </article>
+                </a>           
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+     </section>
+
+
+
+    
+
+
+
+
+
+     <footer class = "footer">
+        <div class = "footer-content">
+        <div class = "footer-links">
+            <a href = "index.html">Acasă</a>
+            <a href = "desprenoi.html">Despre noi</a>
+            <a href = "contact.html">Contact</a>
+            <a href = "#">Politici și Termeni</a>
+        </div>
+        <div class="footer-social">
+            <span>Urmărește-ne</span>
+            <a href="#"><img src="imagini/icons/icons8-instagram-48.png" alt="Instagram"></a>
+            <a href="#"><img src="imagini/icons/icons8-facebook-48.png" alt="Facebook"></a>
+            <a href="#"><img src="imagini/icons/icons8-pinterest-48.png" alt="Pinterest"></a>
+          </div>
+    </div>
+
+     </footer>
+
+
+     <script src="vegan.js"></script>
+</body>
+</html>

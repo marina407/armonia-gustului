@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">   <!-- stelute review -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_back" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+    <title>Armonia Gustului</title>
+</head>
+<body>
+    <div class="hamburger-menu" id="hamburger-menu">
+        &#9776;
+    </div>  
+    <!-- logo + meniu -->
+    <header id="header">
+        <a href = "index.html" class = "logo">
+            <img src ="imagini/LOGO.jpeg" alt="logo">
+        </a>
+       
+        <nav>
+            <ul>
+                <li><a href="desprenoi.html">Despre noi</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Rețete
+                        <img src="imagini/icons/icons8-arrow-down-30.png" alt="Săgeată în jos" class="arrow">
+
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#retete1">Aperitive</a>
+                        <a href="#retete2">Salate</a>
+                        <a href="#retete3">Ciorbe și Supe</a>
+                        <a href="#retete3">Feluri principale și Granituri</a>
+                        <a href="deserturi.html">Deserturi</a>
+                    </div>
+
+
+                    <li class="dropdown">
+                        <a href="javascript:void(0)" class="dropbtn">Rețete speciale
+                            <img src="imagini/icons/icons8-arrow-down-30.png" alt="Săgeată în jos" class="arrow">
+
+                        </a>
+                        <div class="dropdown-content">
+                            <a href="vegan.html">Vegane</a>
+                            <a href="#speciala2">Vegetariene</a>
+                            <a href="#speciala3">Fără gluten </a>
+                        </div>
+                    </li>  
+                <li><a href="TehniciCulinare.html">Tehnici culinare</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    
+     <!-- sectiune hero pt imagine + text de prezentare -->
+     <section class = "hero">
+        <div class = "text-introducere">
+            <h1> Bine ai venit pe Armonia Gustului! Locul unde poți găsi rețete pentru 
+                toate gusturile și ocaziile. Fie că ești un bucătar începător sau un expert,
+                vei găsi inspirație și idei delicioase pentru fiecare masă.</h1>
+            
+        </div>
+
+        <div class = "search-bar">
+            <span class="search-icon material-symbols-outlined">search</span>
+            <input type = "search" placeholder="Caută rețetă sau ingriedent...">           
+        </div>
+        
+     </section>
+
+          <!-- sectiune noutati pt text + carusel de imagini -->
+
+     <section class = "noutati">
+        <h2>
+            Descoperă cele mai noi rețete! 
+        </h2>
+
+     <section class="image-gallery">
+        <div class="carousel">
+        <img src="imagini/carusel/salata prezentare.jpeg" alt="imagine roma">
+        <img src="imagini/carusel/placinta vegana prezentare.png" alt="imagine roma">
+        <img src="imagini/carusel/sfecla prezentare.jpeg" alt="imagine roma">
+        <img src="imagini/carusel/Supa crema de ardeti copti prezentare.png" alt="imagine roma">
+        <img src="imagini/carusel/salata prezentare.jpeg" alt="imagine roma">
+
+        </div>
+    <button class="carousel-button left" onclick="moveCarousel(-1)">&#10094;</button>
+    <button class="carousel-button right" onclick="moveCarousel(1)">&#10095;</button>
+     </section>
+         <!--  
+        <button class="carousel-prev" onclick="moveCarousel(-1)">Prev</button>
+        <button class="carousel-next" onclick="moveCarousel(1)">Next</button>
+
+        </div>
+
+        <div style="text-align: center">
+            <span class = "dot active" onclick = "currentSlides(1)"></span>
+            <span class = "dot" onclick = "currentSlides(2)"></span>
+            <span class = "dot" onclick = "currentSlides(3)"></span>
+            <span class = "dot" onclick = "currentSlides(4)"></span>
+        </div>
+        <br>-->
+     </section>
+     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src = "index.js"></script>
+
+
+     <section class="inspiration"> 
+       
+        <h2> Inspiră-te din topul celor mai delicioase preparate! </h2>
+       
+        <div class = "insp-item">
+            <a href="#">
+            <article class="recipe">
+                <h3>Bruschete cu roșii și busuioc</h3>
+                <img src="imagini/bruschete prezentare.jpeg">
+            <p>Arome proaspete de roșii dulci și busuioc parfumat pe pâine crocantă. Perfecte pentru un aperitiv rapid!</p>
+            <p>Timp total pentru pregătire și gătire: 25 min</p>
+            <div class="review-stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              <span>(30)</span>
+             </div>
+                
+            </article>
+            </a>
+        </div>      
+
+        <div class="insp-item">
+            <a href="#">
+                <article class="recipe">
+                    <h3>Placintă cu crustă crocantă, ciocolată
+                        și bezea caramelizată</h3>
+                    <img src="imagini/placinta prezentare.jpeg"> 
+                    <p> Desert aromat, cu textură delicată și crocantă, combinație de ciocolată belgiană și bezea ce oferă o notă de caramel</p>
+                    <p>Timp total pentru pregătire și gătire: 50 min</p>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      <span>(42)</span>
+                     </div>
+
+                </article>
+            </a>
+           
+        </div>
+
+
+        <div class = "insp-item">
+            <a href="#">
+                <article class="recipe">
+                    <h3>Paste cu creveți  în sos alb 
+                        cu vin demisec</h3>
+                    <img src="imagini/creveti prezentare.jpeg">
+                    <p>Paste delicate, îmbinate cu creveți suculenți și un sos cremos, cu o subtilă aromă de vin.</p>
+                    <p>Timp total pentru pregătire și gătire: 45 min</p>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      <span>(61)</span>
+                     </div>     
+                    </article>
+                </a>
+            
+        </div>
+     </section>
+     
+     <h2 id="intro-cards">Îmbunătățește-ți abilitățile în bucătărie cu ajutorul tehnicilor noastre culinare,
+        de la tăieturi precise pentru legume și carne, până la metode de gătit care scot la iveală arome  și texturi autentice.</h2>
+
+
+     <section class = "cards-container">
+      
+        <div class = "card">
+            <a href = "TehnicaCulinara-Taiere.html"> <img src = "imagini/taiere prezentare.jpeg" alt = "Tehnica culinara de taiere">
+                <div class="card-text">
+                <h3>Te-ai întrebat cum să tai legumele ca un bucătar profesionist?</h3>
+                <p>Alege tehnica de tăiere potrivită în funcție de ingredientul cu care lucrezi, acest lucru nu doar că îți ușurează munca,
+                dar pot face o mare diferență în preparatele tale. Testează-ți abilitățile!</p>
+                </div>
+            </a>           
+        </div>
+
+        <div class = "card">
+            <a href = "#">
+                <img src="imagini/piure prezentare.jpg">
+                <div class="card-text">
+                <h3>Cartofii – un deliciu clasic!</h3>
+                <p> Învață să prepari cel mai bun piure, de la alegerea cartofilor potriviți, la metoda corectă de fierbere și echilibrul ideal al ingredientelor.
+                    Fiecare detaliu contribuie la un piure perfect.</p>
+                </div>
+            </a>
+        </div>
+
+        <div class = "card">
+            <a href ="#">
+                <img src="imagini/masurare prezentare.jpeg">
+                <div class="card-text">
+                <h3>Învață să măsori corect ingredientele pentru a crea preparate delicioase de fiecare dată!</h3>
+                <p>Cântărirea ingredientelor în bucătărie, fie ele uscate sau lichide, este o metodă esențială care ajută la obținerea unor rețete mai precise și mai reușite. 
+                   Fie că prepari prăjituri, sosuri fine sau feluri de mâncare complexe, cântarirea te ajută să obții rezultate perfecte de fiecare dată.</p>
+                </div>   
+            </a>
+
+
+        </div>
+     </section>
+
+     <footer class = "footer">
+        <div class = "footer-content">
+        <div class = "footer-links">
+            <a href = "index.html">Acasă</a>
+            <a href = "desprenoi.html">Despre noi</a>
+            <a href = "contact.html">Contact</a>
+            <a href = "#">Politici și Termeni</a>
+        </div>
+        <div class="footer-social">
+            <span>Urmărește-ne</span>
+            <a href="#"><img src="imagini/icons/icons8-instagram-48.png" alt="Instagram"></a>
+            <a href="#"><img src="imagini/icons/icons8-facebook-48.png" alt="Facebook"></a>
+            <a href="#"><img src="imagini/icons/icons8-pinterest-48.png" alt="Pinterest"></a>
+          </div>
+    </div>
+
+     </footer>
+
+    
+</body>
+</html>
+
+ <!--  -->

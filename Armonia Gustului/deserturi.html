@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="deserturi.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">   <!-- stelute review -->
+
+    <title>Rețete</title>
+</head>
+<body>
+    <div class="hamburger-menu" id="hamburger-menu">
+        &#9776;
+    </div> 
+    <header id = "header">
+        <a href = "index.html" class = "logo">
+            <img src ="imagini/LOGO.jpeg" alt="logo">
+        </a>
+        <nav >
+            <ul>
+                <li><a href="desprenoi.html">Despre noi</a></li>
+
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Rețete
+                        <img src="imagini/icons/icons8-arrow-down-30.png" alt="Săgeată în jos" class="arrow">
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#retete1">Aperitive</a>
+                        <a href="#retete2">Salate</a>
+                        <a href="#retete3">Ciorbe și Supe</a>
+                        <a href="#retete3">Feluri principale și Granituri</a>
+                        <a href="deserturi.html">Deserturi</a>
+                    </div>
+
+
+                    <li class="dropdown">
+                        <a href="javascript:void(0)" class="dropbtn">Rețete speciale
+                            <img src="imagini/icons/icons8-arrow-down-30.png" alt="Săgeată în jos" class="arrow">
+                        </a>
+                        <div class="dropdown-content">
+                            <a href="vegan.html">Vegane</a>
+                            <a href="#speciala2">Vegetariene</a>
+                            <a href="#speciala3">Fără gluten </a>
+                        </div>
+                    </li>    
+                
+                
+                <li><a href="TehniciCulinare.html">Tehnici culinare</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                
+                <li class="search-container">
+                    <a href="javascript:void(0)" class="search-icon" onclick="toggleSearch()">
+                        <img src="imagini/icons/Search.png" alt="Caută rețetă sau ingrident..." class="custom-icon">
+                    </a>
+                    <input type="text" id="search-input" placeholder="Caută rețetă sau ingrident..." />
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+                        <!--breadcrumb-->
+    <nav class="breadcrumb">
+    <a href="#">Rețete</a>
+    <span>&gt;</span>
+    <a href="deserturi.html" class="active">Deserturi</a>
+    </nav>                    
+
+    <section class = "recipes">
+        <h2>Explorează o selecție delicioasă de rețete vegane, perfect adaptate pentru un stil de viață sănătos și sustenabil!</h2>
+        <div class="recipes-container">
+        <div class = "recipes-item">
+            <a href="placinta.html">
+                <article class="recipe">
+                    <h3>Placintă cu crustă crocantă, ciocolată si bezea caramelizată</h3>
+                    <img src="imagini/placinta prezentare.jpeg">
+            <p>Un desert sănătos, cu crustă crocantă și umplutură cremoasă de dovleac. Perfectă pentru toamnă!</p>
+            <p id="paragraf-r">Timp total pentru pregătire și gătire: 1 oră și 5 minute</p>
+            <div class="review-stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              <span>(30)</span>
+             </div>
+            </article>
+            </a>            
+        </div>
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                <article class="recipe">
+                    <h3> Cremă de Zahăr Ars </h3>
+                    <img src="imagini/crema de zahar ars.jpeg">
+                    <p>Un preparat simplu, dar rafinat, cu un strat caramelizat crocant și o cremă catifelată care se topește în gură.</p>
+                    <p id="paragraf-r">Timp total pentru pregătire și gătire: 50 min</p>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      <span>(52)</span>
+                     </div>
+
+                </article>
+            </a>            
+        </div>
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Salam de Biscuiți cu Fulgi de Cocos</h3>
+                <img src="imagini/salam de biscuiti.jpeg ">
+                <p>Desertul copilăriei reinterpretat, cu bucăți de rahat și cacao intens aromată, presarat cu fulgi de cocos – perfect pentru orice ocazie dulce.</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire: 25 min</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  <span>(29)</span>
+                 </div>
+                 </article>
+                </a>           
+        </div>
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Ruladă Matcha cu Banane</h3>
+                <img src="imagini/rulada cu banana.jpg">
+                <p>Un desert cu matcha care nu ofera doar culoarea verde, ci și o aromă distinctă, ușor amăruie și un miez cremos de banană,</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire:  1 oră și 5 minute</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                  <span>(61)</span>
+                 </div>
+                 </article>
+                </a>           
+        </div>
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Tiramisu Italian – Deliciul Clasic</h3>
+                <img src="imagini/tiramisu.jpeg">
+                <p>Un strat fin de mascarpone, pișcoturi însiropate cu cafea și un praf de cacao – desertul italian ce cucerește prin simplitate și rafinament.</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire: 50 min</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  <span>(41)</span>
+                 </div>
+                 </article>
+                </a>        
+        </div>
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Brioșe cu Ciocolată Topită</h3>
+                <img src="imagini/briose.jpg">
+                <p>Brioșe pufoase pline de bucăți mărunte de ciocolată care se topesc la fiecare mușcătură, perfecte pentru iubitorii de ciocolată.</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire: 25 min</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star-half-alt"></i>
+                  <span>(37)</span>
+                 </div>
+
+                 </article>
+                </a>           
+        </div>
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Chec cu lămâie</h3>
+                <img src="imagini/chec.jpeg">
+                <p> Desert simplu - un chec pufos cu arome naturale de lămâie. Echilibrat între dulce și acrișor, pe placul tuturor . </p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire:  1 oră și 5 minute</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  <span>(40)</span>
+                 </div>
+
+                 </article>
+                </a>           
+        </div>
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Papanși Tradiționali cu Dulceață și Smântână</h3>
+                <img src="imagini/papanasi.jpeg ">
+                <p>Prăjiți până devin aurii, acești papanși sunt serviți cu un amestec generos de dulceață fructată și smântână fină.</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire: 50 min</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  <span>(71)</span>
+                 </div>
+
+                 </article>
+                </a>           
+        </div>
+
+
+        <div class = "recipes-item">
+            <a href="#">
+                 <article class = "recipe">
+                    <h3>Clătite americane cu zmeură</h3>
+                <img src="imagini/clatite.jpg ">
+                <p>Pufoase și delicate, aceste clătite sunt umplute cu zmeură proaspătă și completate cu putin sirop dulce sau miere, la alegere.</p>
+                <p id="paragraf-r">Timp total pentru pregătire și gătire: 25 min</p>
+                <div class="review-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  <span>(40)</span>
+                 </div>
+                 </article>
+                </a>           
+        </div>
+        </div>
+
+               
+     </section>
+     <div class="pagination">
+        <button class="page-btn">1</button>
+        <button class="page-btn-2">2</button>
+        <a href="#" class="next-btn">înainte &gt;</a>
+    </div>
+     
+     <footer class = "footer">
+        <div class = "footer-content">
+        <div class = "footer-links">
+            <a href = "index.html">Acasă</a>
+            <a href = "desprenoi.html">Despre noi</a>
+            <a href = "contact.html">Contact</a>
+            <a href = "#">Politici și Termeni</a>
+        </div>
+        <div class="footer-social">
+            <span>Urmărește-ne</span>
+            <a href="#"><img src="imagini/icons/icons8-instagram-48.png" alt="Instagram"></a>
+            <a href="#"><img src="imagini/icons/icons8-facebook-48.png" alt="Facebook"></a>
+            <a href="#"><img src="imagini/icons/icons8-pinterest-48.png" alt="Pinterest"></a>
+          </div>
+    </div>
+     </footer>
+
+     <script src="deserturi.js"></script>
+</body>
+</html>

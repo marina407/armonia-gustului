@@ -1,0 +1,347 @@
+body{
+    background-color: #FBF6F6;
+    margin: 0; /* Elimină margin-ul implicit */
+    padding: 0;
+    padding-top: 60px; /*face loc barei de meniu (mai ales scand scroollezi) */ 
+   
+}
+
+
+header{
+    display: flex; /*se a;iniaza orice pe orizontala*/
+    background-color: white;
+    width: 100%;      
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 1000; /* Asigură-te că bara de meniu este deasupra altor elemente */
+    transition: top 0.3s ease; 
+    justify-content: space-between; /*spatiu intre logo si restul din bara*/
+}
+
+
+/*pt submeniu*/
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none; /* Ascunde submeniul */
+    position: absolute;
+    background-color: #fff;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd; /* Culoare la hover pe linkurile din submeniu */
+}
+
+/* Când cursorul este pe meniul dropdown, afișează submeniul */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Optional: Adaugă o tranziție pentru deschiderea mai lină */
+.dropdown-content {
+    transition: opacity 0.4s ease-in-out;
+}
+
+
+
+.logo img{
+    height: 20px;
+    padding-left: 35px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    padding-right: 45px;  
+    align-items: center; 
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    align-items: center;
+}
+
+.arrow {
+    width: 18px;
+    height: 18px;
+    margin-left: 8px;
+    transition: transform 0.3s ease; /* Rotire lină */
+    vertical-align: middle;  /*sa fei sagetiile la mijloc cu textul din meniu*/
+}
+
+.dropdown:hover .arrow {
+    transform: rotate(180deg); /* Rotește săgeata */
+}
+
+
+
+      /*BARA DE SEARCH*/
+
+/* Stil pentru imaginea PNG */
+.custom-icon {
+    width: 35px; /* Ajustează dimensiunea dorită */
+    height: 29px;
+    cursor: pointer; /* Arată că este un element interactiv */
+    transition: transform 0.3s ease; /* Efect de hover */
+    vertical-align: middle; 
+}
+
+.custom-icon:hover {
+    transform: scale(1.1); /* Mărește imaginea la hover */
+}
+
+/* Câmpul de căutare */
+.search-container input {
+    display: none; /* Ascuns inițial */
+    position: absolute;
+    right: 0;
+    top: 50px;
+    margin-right: 10px;
+    border: 1px solid #b47105;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 8px;
+    width: 250px;
+    z-index: 2000;
+    padding: 10px;
+    background: rgba(250, 223, 180, 0.953);
+}
+
+/* Afișează câmpul de căutare */
+.search-container.active input {
+    display: block;
+}
+
+
+
+
+
+   /* EDIATRE BUNA DE FAPT*/
+.recipes{
+    text-align: justify;
+    margin: 0 auto; /* Centrează secțiunea */
+    padding: 0 20px;
+    }
+
+.recipes-container {
+    display: grid;
+    width: 100%;
+    margin: 0 auto;
+    justify-items: center;
+    grid-template-columns: repeat(3, 1fr); /* 3 coloane egale */
+    gap: 20px; /* Spațiu între imagini */
+    justify-items: center; /* Centrează elementele pe orizontală */
+}
+
+
+   .recipes img{
+    
+    text-align: center; 
+   
+   } 
+
+ 
+
+   .recipes a{
+    text-decoration: none;  
+    display: block; /* Pentru a permite clicul pe întreg textul */
+    color: black; 
+    font-weight: bold;
+    word-wrap: break-word;
+    max-width: 250px; /*specificam latimea maxima, daca textul e mai lung sa fie scris pe urm rand*/
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+   .recipes-item img{
+    width: 280px;
+    height: 180px;
+    border-radius: 25px;
+    justify-content: center; 
+    flex-wrap: wrap;
+   }
+
+ .recipes-item{
+    text-align: center;
+    width: 100%; /* Se adaptează dimensiunii celulei */
+    max-width: 280px; /* Limitează dimensiunea maximă */
+    margin: 0; /* Elimină marginile suplimentare */  
+    
+ }
+
+.recipes-item p{
+    max-width: 200px;
+  
+}
+
+
+
+.recipes h2{
+    margin-bottom: 35px; 
+    font-size: 18px;
+}
+
+
+.recipe h3{
+    font-size: 16px;
+    margin: 10px 0 0;
+}
+
+.recipe { 
+    background-color: #fbf6f6f3;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(223, 10, 10, 0.1);
+    padding: 10px;
+    width:110%;
+    max-width:280px; /* Pentru a menține dimensiunea uniformă */
+    height: 420px; /* Înălțime fixă */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.recipe p {
+  margin: 5px 0;
+  font-weight: 100;
+  font-size: 14px;
+  max-width: 200px; /* Lățime maximă pentru text */
+    /* Centrează textul orizontal */
+    margin-left: auto; /* Centrează în raport cu containerul */
+    margin-right: auto; /* Centrează în raport cu containerul */
+} 
+
+
+
+#paragraf-r  {
+    margin-left:10px;
+    text-align: justify;
+
+}
+
+.review-stars {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    color: #FFD700; /* Culoarea aurie pentru stele */
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+.review-stars span {
+    margin-left: 8px; /* Distanța între stele și numărul de recenzii */
+    font-size: 16px;
+    color: #333; /* Culoare pentru text */
+}
+
+
+
+.footer {
+    background: linear-gradient(
+        to right,
+        rgba(238, 46, 31, 100), 
+        rgba(240, 80, 54, 100), 
+        rgba(243, 117, 58, 100),
+        rgba(230, 125, 13, 0.76) 
+    ); 
+    color: white;
+    padding: 25px 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-social {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .footer-social span {
+    font-size: 16px;
+    flex-direction: column;
+  }
+  
+  .footer-social a img {
+    width: 32px;
+    height: 32px;
+  }
+  
+
+/*BREADCRUMB*/
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 5px; /* Spațiu între elemente */
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+    margin: 20px 20PX; 
+}
+
+.breadcrumb a {
+    text-decoration: none; 
+    color: black; /* Culoarea linkurilor */
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline; /* Adaugă subliniere pe hover */
+}
+
+.breadcrumb span {
+    color: #000; /* Culoarea separatorului */
+}
+
+.breadcrumb .active {
+    color: #E76F51; /* Culoare pentru elementul activ */
+    font-weight: bold;/* Diferă de linkurile normale */
+    pointer-events: none; /* Dezactivează click pe elementul activ */
+}
+

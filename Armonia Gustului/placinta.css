@@ -1,0 +1,460 @@
+body{
+    background-color: #FBF6F6;
+    margin: 0; /* Elimină margin-ul implicit */
+    padding: 0;
+    padding-top: 60px; /*face loc barei de meniu (mai ales scand scroollezi) */ 
+   
+}
+
+
+header{
+    display: flex;
+    background-color: white;
+    width: 100%;      
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 1000; 
+    transition: top 0.3s ease; 
+    justify-content: space-between; 
+}
+
+/*pt submeniu*/
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd; 
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+.dropdown-content {
+    transition: opacity 0.4s ease-in-out;
+}
+
+
+
+.logo img{
+    height: 20px;
+    padding-left: 35px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    padding-right: 45px;  
+    align-items: center; 
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    align-items: center;
+}
+
+.arrow {
+    width: 18px;
+    height: 18px;
+    margin-left: 8px;
+    transition: transform 0.3s ease; 
+    vertical-align: middle;  
+}
+
+.dropdown:hover .arrow {
+    transform: rotate(180deg); 
+}
+
+      /*BARA DE SEARCH*/
+
+.custom-icon {
+    width: 35px;
+    height: 29px;
+    cursor: pointer; 
+    transition: transform 0.3s ease; 
+    vertical-align: middle; 
+}
+
+.custom-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Câmpul de căutare */
+.search-container input {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 50px;
+    margin-right: 10px;
+    border: 1px solid #b47105;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 8px;
+    width: 250px;
+    z-index: 2000;
+    padding: 10px;
+    background: rgba(250, 223, 180, 0.953);
+}
+
+.search-container.active input {
+    display: block;
+}
+
+/*BREADCRUMB*/
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 5px; 
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+    margin: 20px 20PX; 
+}
+
+.breadcrumb a {
+    text-decoration: none; 
+    color: black; 
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline; 
+}
+
+.breadcrumb span {
+    color: #000; 
+}
+
+.breadcrumb .active {
+    color: #E76F51; 
+    font-weight: bold;
+    pointer-events: none; /* Dezactivează click pe elementul activ */
+}
+
+
+.review-stars {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    color: #FFD700; 
+    margin-bottom: 10px;
+    margin: 20px;
+}
+
+.review-stars span {
+    margin-left: 8px; 
+    font-size: 16px;
+    color: #333; 
+}
+
+
+
+.imagine img{
+    width: 380px;
+    height: 250px;
+    border-radius: 25px;
+    justify-content: center; 
+    flex-wrap: wrap;
+    margin-left: 50px;
+}
+
+
+
+.reteta { 
+    background-color: rgba(245, 180, 122, 0.20); 
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(223, 10, 10, 0.1);
+    padding: 15px;
+    width:110%;
+    max-width:280px;
+    height: 420px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 30px 0 30px 100px;
+    padding: 10px 125px 10px 20px;
+
+}
+
+
+ h1{
+  margin: 20px;
+}
+
+.reteta p {     
+  font-size: 16px;
+  max-width: 200px; 
+  margin-left: 15px;   
+} 
+
+
+.paragraf-r  {
+    margin-left: 30px;
+    text-align: justify;
+    flex-direction: column;
+}
+
+
+body {
+    background-color: #fbf6f6;
+    font-family:'Times New Roman', Times, serif;
+  }
+  
+  .info-box {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    max-width: 400px; /* Sau ajustați dimensiunea după nevoie */
+    margin: 50px ;
+  }
+  
+  .info-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative; 
+  }
+  
+  .info-item {
+    text-align: center;
+    flex: 1; 
+  }
+  
+  .info-item strong {
+    font-size: 16px;
+    color: #000;
+    display: block;
+    margin-bottom: 10px;
+  }
+  
+  .info-item span {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .info-divider {
+    width: 1px;
+    background-color: #eee; 
+    height: 100%; 
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%; 
+    transform: translateX(-50%);
+  }
+  
+  .horizontal-divider {
+    height: 1px;
+    background-color: #eee; 
+    margin: 15px 0; 
+  }
+  
+  .nutritional-values strong {
+    display: block;
+    margin-bottom: 25px;
+    font-size: 16px;
+    color: #000;
+
+  }
+  
+  .nutrition-details {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; 
+    gap: 15px; 
+  }
+  
+  .nutrition-details div {
+    text-align: center;
+    flex: 1; 
+  }
+  
+  .nutrition-details strong {
+    font-size: 14px;
+    color: #000;
+    display: block;
+  }
+  
+  .nutrition-details span {
+    font-size: 14px;
+    color: #555;
+  }
+  
+
+
+  .content{
+    margin-left: 30px;
+  }
+
+
+  .preparare{
+    margin:30px;
+  }
+
+  
+.img-items {
+  display: flex;
+  justify-content: center;
+  gap: 60px; /* Spațiu între imagini */
+  margin: 0 auto; /* Centrează containerul în pagină */
+  max-width: 100%; 
+  margin: 35px 0 35px 0;
+}
+
+.img-items img {
+  max-width: calc(40% - 30px); /* Imaginile ocupă jumătate din lățime, minus spațiul de gap */
+  width: 100%; /* Imaginile vor ocupa toată lățimea cardului */
+  height: auto; /* Înălțimea se va ajusta proporțional */
+  border-radius: 25px;
+  margin-top: 20px;
+}
+
+
+
+
+.formular button { 
+  background-color: #FBF9F9;
+  color: #BF2525;
+  border: none; 
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  width: 120px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);        
+  margin-left: 35%;
+}
+
+
+.formular label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: bold;
+  justify-content: center;
+  font-size: 15px;
+}
+
+.formular input{ 
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 50px;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Umbră subtilă */
+} 
+
+
+.formular textarea {
+  width:  77%;
+  padding: 35px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+}
+
+.formular {
+  width: 40%;
+  background: rgba(243, 203, 168, 0.44); 
+  padding: 20px;
+  border-radius: 10px;
+  margin-left: 10%;
+  margin-bottom: 100px; 
+  
+}
+
+#rating-text{
+  color: #000;
+
+}
+
+.review-stars{
+  display: inline;
+}
+
+
+
+/*footer*/
+.footer {
+  background: linear-gradient(
+      to right,
+      rgba(238, 46, 31, 100), 
+      rgba(240, 80, 54, 100), 
+      rgba(243, 117, 58, 100),
+      rgba(230, 125, 13, 0.76) 
+  ); 
+  color: white;
+  padding: 25px 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-social span {
+  font-size: 16px;
+  flex-direction: column;
+}
+
+.footer-social a img {
+  width: 32px;
+  height: 32px;
+}

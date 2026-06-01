@@ -1,0 +1,641 @@
+
+body{
+    background-color: #FBF6F6;
+    margin: 0;
+    padding: 0;
+    padding-top: 60px; 
+   }
+
+
+
+header{
+    display: flex; 
+    background-color: white;
+    width: 100%;      
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 1000; 
+    transition: top 0.3s ease; 
+    justify-content: space-between;
+}
+
+
+
+.logo img{
+    height: 20px;
+    padding-left: 35px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+nav.active {
+    display: flex; /* Afișăm meniul când clasa este adăugată */
+}
+
+nav ul{
+    display: flex;
+    gap: 50px;
+    padding-right: 45px;
+    
+    
+}
+
+nav ul li{
+    list-style: none;
+
+
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+
+.arrow {
+    width: 18px;
+    height: 18px;
+    margin-left: 8px;
+    transition: transform 0.3s ease; /* Rotire lină */
+    vertical-align: middle;  /*sa fei sagetiile la mijloc cu textul din meniu*/
+}
+
+.dropdown:hover .arrow {
+    transform: rotate(180deg); 
+}
+
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none; 
+    position: absolute;
+    background-color: #fff;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd; /* Culoare la hover pe linkurile din submeniu */
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content {
+    transition: opacity 0.3s ease-in-out;
+}
+
+
+
+
+
+
+.hero{
+    background-image: url('imagini/background\ img.png');    
+    background-size: cover;
+    background-position: center ;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: justify;
+    height: 80vh; 
+}
+
+
+.text-introducere h1{
+    margin: 0;
+    text-align: justify;
+    padding: 80px 40px 70px 40px;
+    font-size: 25px;
+}
+
+.search-bar{
+    cursor: pointer;
+    display: flex;
+    background-color: #FF7D29;
+    width: max-content;
+    align-items: center;
+    padding: 10px;
+    border-radius: 55px;
+    transition: box-shadow 0.25s;
+    margin-left: 60px;    
+}
+
+.search-bar input{
+    font-size: 12px;
+    color:white;
+    margin-left: 7px ;
+    outline: none;
+    border: none;
+    background: transparent;
+    width: 395px; /*lungimea barei practic*/
+  
+    
+}
+
+.search-bar input::placeholder{
+    color: rgba(255, 255, 255, 0.5); /* Alb translucid */
+
+}
+
+.search-bar:focus-within{
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.75);
+}
+
+
+.search-icon{
+    color: rgba(255, 255, 255, 1); /* Alb complet solid */
+    padding-left:10px;  
+    padding-right: 10px;    
+
+}
+
+
+.noutati h2{
+    font-size: 25px;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+
+
+.search-bar {
+    margin-top: 20px;
+}
+.image-gallery {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.carousel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    gap: 20px; 
+}
+
+.carousel img {
+        width: 460px;
+    height: 216px;
+    border-radius: 47px;
+    object-fit: cover;
+
+    object-fit: cover;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-button {
+    position: absolute;
+    top: 50%; 
+    transform: translateY(-50%); 
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    font-size: 20px;
+    z-index: 1000;
+    border-radius: 5px;
+}
+
+.carousel-button.left {
+    left: 10px;
+}
+
+.carousel-button.right {
+    right: 10px; 
+}
+
+.indicators {
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.indicator {
+    width: 10px;
+    height: 10px;
+    background-color: #ccc;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.indicator.active {
+    background-color: #f36e44;
+}
+
+
+
+
+/*retetele delicioase + stelute*/
+   .inspiration img{
+ 
+    text-align: center; 
+   
+   } 
+
+   .inspiration a{
+    text-decoration: none;  
+    display: block; 
+    color: black; 
+    font-weight: bold;
+    word-wrap: break-word;
+    max-width: 250px;
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+   .insp-item img{
+    width: 280px;
+    height: 180px;
+    border-radius: 25px;
+    justify-content: center; 
+    flex-wrap: wrap;
+   }
+
+ .insp-item{
+    text-align: center;
+    display: inline-block;
+    flex-direction: row;
+    margin: 0 auto; 
+    margin: 30px;     
+ }
+
+.insp-item p{
+    max-width: 200px;  
+}
+
+
+.inspiration h2{
+    margin-bottom: 35px; 
+    margin: 0;
+    margin-left:40px;    
+}
+
+.recipe h3{
+    font-size: 17px;
+}
+.recipe { 
+    background-color: #fbf6f6f3;
+    border-radius: 10px; 
+    box-shadow: 0 0 10px rgba(223, 10, 10, 0.04);
+    padding: 5px 7px;
+    width: 120%; }
+
+.recipe p {
+  margin: 5px 0;
+  font-weight: 100;
+  font-size: 14px;
+  text-align: center;
+} 
+
+.review-stars {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    color: #FFD700; 
+}
+
+.review-stars span {
+    margin-left: 8px;
+    font-size: 16px;
+    color: #333; 
+}
+
+
+
+
+
+/*pentru cards cu tehnicile culinare*/
+
+.cards-container{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    padding-right: 70px;
+    padding-left: 70px;
+    padding-bottom:70px ;
+    overflow: hidden;
+}
+
+.card{
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    background-color: rgba(245, 180, 122, 0.31);
+    padding: 20px;
+    border-radius: 30px;
+}
+.card:hover {
+    transform: scale(1.02); 
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); 
+}
+
+.card img{
+    height: 200px;
+    width: 300px;
+    border-radius: 25px;
+    margin-right: 20px;
+
+}
+
+.card a{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    flex-direction: row;
+    gap: 20px; 
+}
+
+
+.card-text{
+    justify-content: center; 
+    flex-direction: column;
+    display: flex;
+}
+.card-text h3{
+    text-align: center;
+}
+.card-text p{
+    text-align: justify;
+}
+
+.intro-cards{
+    margin-bottom: 35px; 
+    padding-left : 40px;
+}
+
+
+
+/*footer*/
+.footer {
+    background: linear-gradient(
+        to right,
+        rgba(238, 46, 31, 100), 
+        rgba(240, 80, 54, 100), 
+        rgba(243, 117, 58, 100),
+        rgba(230, 125, 13, 0.76) 
+    ); 
+    color: white;
+    padding: 23px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+
+  }
+  
+  .footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-social {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .footer-social span {
+    font-size: 13px;
+    flex-direction: column;
+  }
+  
+  .footer-social a img {
+    width: 32px;
+    height: 32px;
+  }
+  
+
+  .hamburger-menu {
+    display: none;
+     font-size: 30px;
+     cursor: pointer;
+     color: rgb(105, 54, 54);
+     justify-content: center;
+     align-items: center;
+     position: absolute;
+     right: 20px;
+     top: 15px;
+     z-index: 1001;
+ }
+ 
+ .hamburger-menu.active {
+     font-size: 30px;
+     color: rgb(255, 255, 255);
+ }
+
+
+@media (max-width: 600px) {
+    h1{
+        font-size: 25px;
+    }
+   
+    .hamburger-menu  {
+        display: flex; /* Afișează pe mobile */
+        font-size: 30px;
+        align-items: center;
+        cursor: pointer;
+    }
+    
+nav{
+    display: none; /* Ascundem meniul inițial */
+    flex-direction: column;
+    background-color: white;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+.nav {
+    display: none;
+    flex-direction: column;
+}
+
+
+
+nav.active {
+    display: flex;
+}
+
+nav ul {
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+}
+
+/* Permite submeniurilor să se deschidă pe mobil */
+.dropdown-content {
+    position: static;
+    display: none;
+    box-shadow: none;
+    background: none;
+}
+
+.dropdown-content a {
+    padding: 8px 16px;
+}
+
+.dropdown.active .dropdown-content {
+    display: block;
+}
+
+
+
+
+.search-bar{
+    width: 20px;
+    align-items: center;
+    margin: 5px;
+    margin-top: 20%;
+}
+
+    .recipe h2{
+        font-size: 30px;
+        text-align: justify;
+        
+    } 
+    .recipe p{
+        font-size: 15px;
+        text-align: center;
+       
+    }
+        
+    .recipe{
+        display: flex; 
+        flex-direction: column; 
+        align-items: center; 
+        justify-content: center; 
+        text-align: center;
+
+    }
+
+
+#intro-cards {
+    font-size: 18px;
+    margin: 20px;
+    text-align: justify;
+    hyphens: auto;
+}
+
+
+.cards-container{
+    flex-direction: column;
+    gap: 35px;
+    margin: 20px;
+}
+
+
+.card-text{
+    justify-content: center; 
+    flex-direction: column;
+    text-align: center;
+    display: block;    
+}
+.card-text h3{
+    text-align: center;
+}
+.card-text p{
+    text-align: justify;
+}
+
+.card{
+    
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo img {
+        height: 25px;
+    }
+
+    .hero {
+        height: 60vh;
+        padding: 10px;
+    }
+
+    .text-introducere h1 {
+        font-size: 18px;
+        padding: 20px 10px;
+        margin-top: 10%;
+    }
+
+    .search-bar {
+        width: calc(100% - 20px);
+    }
+
+    .inspiration h2 {
+        font-size: 22px;
+        margin: 20px;
+    }
+
+    .cards-container {
+        padding: 10px;
+    }
+
+    .card {
+        gap: 10px;
+    }
+}
