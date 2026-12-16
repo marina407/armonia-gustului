@@ -1,7 +1,7 @@
 # Armonia Gustului
 Armonia Gustului is a static frontend website built with HTML, CSS and JavaScript. It provides a friendly and intuitive platform for anyone passionate about cooking from beginners looking for quick recipes to experienced cooks exploring new techniques. The site includes diverse recipes, special dietary options (vegan, gluten-free), culinary technique guides, and a contact page for community interaction.
 
-<img width="1234" height="1183" alt="image" src="https://github.com/user-attachments/assets/25851952-2c60-4937-bcb6-55ce8bb86cad" />
+<img width="1418" height="1183" alt="image" src="https://github.com/user-attachments/assets/bf0053d1-9b62-4a49-afd6-d223234e15fe" />
 
 
 ## Pages
@@ -16,6 +16,13 @@ Armonia Gustului is a static frontend website built with HTML, CSS and JavaScrip
 | `ThniciCulinare.html` | Culinary Techniques overview |
 | `contact.html` | Contact —> form, email and social media links |
 
+<img width="1455" height="1641" alt="image" src="https://github.com/user-attachments/assets/a8a4ba3e-daf1-47c6-8fd8-006e28c9ec57" />
+
+<img width="1455" height="1641" alt="image" src="https://github.com/user-attachments/assets/9a26f112-b037-4bac-ad3b-59abbb6149bc" />
+
+<img width="1262" height="885" alt="image" src="https://github.com/user-attachments/assets/5869a0ff-0434-4333-ba94-8c918cc37bc5" />
+
+<img width="1455" height="1641" alt="image" src="https://github.com/user-attachments/assets/e0a95986-edf8-410b-a86d-704c9f6d4e0e" />
 
 
 ## How to Run
