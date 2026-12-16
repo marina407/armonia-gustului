@@ -16,9 +16,7 @@ Armonia Gustului is a static frontend website built with HTML, CSS and JavaScrip
 | `ThniciCulinare.html` | Culinary Techniques overview |
 | `contact.html` | Contact —> form, email and social media links |
 
-<img width="1455" height="1641" alt="image" src="https://github.com/user-attachments/assets/a8a4ba3e-daf1-47c6-8fd8-006e28c9ec57" />
-
-<img width="1455" height="1641" alt="image" src="https://github.com/user-attachments/assets/9a26f112-b037-4bac-ad3b-59abbb6149bc" />
+<img width="1262" height="885" alt="image" src="https://github.com/user-attachments/assets/0c14b2d8-4403-4e87-9c72-effbb22044ec" />
 
 <img width="1262" height="885" alt="image" src="https://github.com/user-attachments/assets/5869a0ff-0434-4333-ba94-8c918cc37bc5" />
 
